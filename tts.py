@@ -1,4 +1,4 @@
-# tts.py
+
 import time
 import os
 from TTS.api import TTS
@@ -8,11 +8,9 @@ import pygame
 model_name = "tts_models/en/ljspeech/vits"
 tts = TTS(model_name=model_name, gpu=False)  # CPU mode
 
-# Input (from Gemini/chat output) and Output (speech file)
 input_file = "chat_output.txt"
 audio_file = "coqui_output_fast.wav"
 
-# Initialize pygame mixer for audio playback
 pygame.mixer.init()
 
 last_mtime = None
