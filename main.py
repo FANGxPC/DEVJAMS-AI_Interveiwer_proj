@@ -10,6 +10,7 @@ programs = [
 
 processes = []
 
+
 try:
     for prog in programs:
         print(f"🔄 Starting {prog} ...")
